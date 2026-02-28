@@ -1,0 +1,907 @@
+
+<!DOCTYPE html>
+<html lang="ru" data-theme="orange">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="БАРАБЭНД — шоу барабанов нового формата в Беларуси. Живой звук, хореография, харизма. Одержимость, Хиппи, Амазонки. Корпоративы, фестивали, праздники.">
+    <meta name="keywords" content="шоу барабанов, барабанное шоу, Барабэнд, барабаны Минск, барабаны Беларусь, drum show, корпоратив, фестиваль">
+    <meta property="og:title" content="БАРАБЭНД — Шоу Барабанов Нового Формата">
+    <meta property="og:description" content="Живой звук, яркая хореография, дикая энергия. 600+ выступлений. Корпоративы, фестивали, праздники.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://baraband.by">
+    <title>БАРАБЭНД — Шоу Барабанов Нового Формата</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- AOS Animations -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+
+    <!-- GLightbox -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+
+    <!-- Swiper -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== PRELOADER ===== -->
+<div class="preloader" id="preloader">
+    <div class="preloader__spinner"></div>
+</div>
+
+<!-- ===== HEADER ===== -->
+<header class="header" id="header">
+    <div class="container">
+        <div class="header__inner">
+            <a href="index.html" class="header__logo">
+                <svg class="header__logo-svg" viewBox="0 0 280 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <ellipse cx="20" cy="23" rx="16" ry="11" stroke="var(--primary)" stroke-width="2.5"/>
+                    <ellipse cx="20" cy="17" rx="16" ry="6" fill="var(--primary)"/>
+                    <line x1="11" y1="7" x2="23" y2="18" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="29" y1="7" x2="17" y2="18" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+                    <circle cx="11" cy="7" r="2.2" fill="#fff"/>
+                    <circle cx="29" cy="7" r="2.2" fill="#fff"/>
+                    <text x="46" y="30" font-family="'Montserrat','Arial Black',sans-serif" font-weight="900" font-size="27" letter-spacing="1.5" fill="#fff">БАРАБ<tspan fill="var(--primary)">ЭНД</tspan></text>
+                </svg>
+            </a>
+
+            <nav class="header__nav" id="headerNav">
+                <a href="index.html#programs">Программы</a>
+                <a href="index.html#formats">Форматы шоу</a>
+                <a href="index.html#products">Услуги</a>
+                <a href="index.html#stats">О нас</a>
+                <a href="index.html#gallery">Галерея</a>
+                <a href="#contact">Контакты</a>
+            </nav>
+
+            <div class="header__actions">
+                <div class="header__social">
+                    <a href="https://instagram.com/baraband_show" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://t.me/baraband_show" target="_blank" rel="noopener" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+                    <a href="tel:+375292203070" aria-label="Phone"><i class="fas fa-phone"></i></a>
+                </div>
+                <a href="#contact" class="btn btn--primary btn--sm">Оставить заявку</a>
+            </div>
+
+            <div class="header__burger" id="burger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- Mobile Navigation Overlay -->
+<div class="mobile-nav" id="mobileNav">
+    <a href="index.html#programs" class="mobile-nav__link">Программы</a>
+    <a href="index.html#formats" class="mobile-nav__link">Форматы шоу</a>
+    <a href="index.html#products" class="mobile-nav__link">Услуги</a>
+    <a href="index.html#stats" class="mobile-nav__link">О нас</a>
+    <a href="index.html#gallery" class="mobile-nav__link">Галерея</a>
+    <a href="#contact" class="mobile-nav__link">Контакты</a>
+    <div class="mobile-nav__socials">
+        <a href="https://instagram.com/baraband_show" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+        <a href="https://t.me/baraband_show" target="_blank" rel="noopener"><i class="fab fa-telegram-plane"></i></a>
+        <a href="https://wa.me/375292203070" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+        <a href="tel:+375292203070"><i class="fas fa-phone"></i></a>
+    </div>
+</div>
+
+<!-- ===== HERO ===== -->
+<section class="hero page-pattern" id="hero">
+    <div class="hero__video-bg">
+        <!-- Replace src with actual video URL -->
+        <video autoplay muted loop playsinline poster="img/hero-poster.jpg">
+            <source src="img/hero-video.mp4" type="video/mp4">
+        </video>
+    </div>
+    <div class="hero__overlay"></div>
+
+    <div class="container">
+        <div class="hero__content">
+            <div class="hero__badge">
+                <i class="fas fa-fire"></i>
+                Шоу барабанов нового формата
+            </div>
+
+            <h1 class="hero__title">
+                Живой звук.<br>
+                Дикая <span class="text-gradient">энергия</span>.<br>
+                Яркая хореография.
+            </h1>
+
+            <p class="hero__subtitle">
+                БАРАБЭНД — три уникальные шоу-программы, которые разорвут ваше мероприятие.
+                Одержимость. Хиппи. Амазонки.
+            </p>
+
+            <div class="hero__buttons">
+                <a href="#contact" class="btn btn--primary">
+                    <i class="fas fa-paper-plane"></i>
+                    Заказать шоу
+                </a>
+                <button class="btn btn--outline" id="heroVideoBtn">
+                    <i class="fas fa-play"></i>
+                    Смотреть видео
+                </button>
+            </div>
+
+            <div class="hero__stats">
+                <div class="hero__stat">
+                    <div class="hero__stat-number" data-count="7">0</div>
+                    <div class="hero__stat-label">лет на сцене</div>
+                </div>
+                <div class="hero__stat">
+                    <div class="hero__stat-number" data-count="600" data-suffix="+">0</div>
+                    <div class="hero__stat-label">выступлений</div>
+                </div>
+                <div class="hero__stat">
+                    <div class="hero__stat-number" data-count="25000">0</div>
+                    <div class="hero__stat-label">зрителей одновременно</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero__scroll">
+        <span>Листайте</span>
+        <div class="hero__scroll-line"></div>
+    </div>
+</section>
+
+<!-- ===== PROGRAMS ===== -->
+<section class="section programs" id="programs">
+    <div class="container">
+        <div class="text-center" data-aos="fade-up">
+            <div class="section-label mx-auto" style="justify-content:center;">Наши программы</div>
+            <h2 class="section-title">Три программы — <span class="text-gradient">одна энергия</span></h2>
+            <p class="section-subtitle mx-auto">Каждая программа — уникальный сценический мир. Выберите свою или доверьтесь продюсеру</p>
+        </div>
+
+        <!-- 3 large showcase cards -->
+        <div class="prog-showcase" data-aos="fade-up" data-aos-delay="100">
+
+            <!-- ОДЕРЖИМОСТЬ -->
+            <div class="prog-card" data-color="#E85D04">
+                <div class="prog-card__visual">
+                    <div class="img-placeholder" style="font-size:3rem;"><i class="fas fa-fire-flame-curved"></i></div>
+                    <div class="prog-card__visual-overlay"></div>
+                    <div class="prog-card__badge">Хит</div>
+                    <button class="prog-card__play program-video-btn" data-video="" aria-label="Промо видео">
+                        <i class="fas fa-play"></i>
+                    </button>
+                </div>
+                <div class="prog-card__body">
+                    <h3 class="prog-card__title">ОДЕРЖИМОСТЬ</h3>
+                    <p class="prog-card__tagline">Демоны на сцене. Первобытная ярость ритма.</p>
+                    <p class="prog-card__desc">
+                        Неудержимые крики, дикая хореография, театральный грим. Синтез перкуссии, театра и первобытной энергии — новый жанр барабанного шоу.
+                    </p>
+                    <div class="prog-card__tags">
+                        <span><i class="fas fa-music"></i> Живой звук</span>
+                        <span><i class="fas fa-masks-theater"></i> Грим</span>
+                        <span><i class="fas fa-bolt"></i> Энергия</span>
+                        <span><i class="fas fa-users"></i> До 50</span>
+                    </div>
+                    <a href="oderzhimost.html" class="btn btn--primary btn--sm prog-card__btn">Подробнее</a>
+                </div>
+            </div>
+
+            <!-- ХИППИ -->
+            <div class="prog-card" data-color="#FAA307">
+                <div class="prog-card__visual">
+                    <div class="img-placeholder" style="font-size:3rem;"><i class="fas fa-sun"></i></div>
+                    <div class="prog-card__visual-overlay"></div>
+                    <div class="prog-card__badge">Лето</div>
+                    <button class="prog-card__play program-video-btn" data-video="" aria-label="Промо видео">
+                        <i class="fas fa-play"></i>
+                    </button>
+                </div>
+                <div class="prog-card__body">
+                    <h3 class="prog-card__title">ХИППИ</h3>
+                    <p class="prog-card__tagline">Свобода, солнце, песок и бесконечный драйв.</p>
+                    <p class="prog-card__desc">
+                        Позитивные улыбки, лёгкость и зажигательный ритм под открытым небом. Идеально для open-air, пляжных вечеринок и летних фестивалей.
+                    </p>
+                    <div class="prog-card__tags">
+                        <span><i class="fas fa-umbrella-beach"></i> Open-air</span>
+                        <span><i class="fas fa-face-smile"></i> Позитив</span>
+                        <span><i class="fas fa-fire"></i> Драйв</span>
+                        <span><i class="fas fa-music"></i> Живой</span>
+                    </div>
+                    <a href="hippi.html" class="btn btn--primary btn--sm prog-card__btn">Подробнее</a>
+                </div>
+            </div>
+
+            <!-- АМАЗОНКИ -->
+            <div class="prog-card" data-color="#DC2626">
+                <div class="prog-card__visual">
+                    <div class="img-placeholder" style="font-size:3rem;"><i class="fas fa-venus-double"></i></div>
+                    <div class="prog-card__visual-overlay"></div>
+                    <div class="prog-card__badge">Girl Power</div>
+                    <button class="prog-card__play program-video-btn" data-video="" aria-label="Промо видео">
+                        <i class="fas fa-play"></i>
+                    </button>
+                </div>
+                <div class="prog-card__body">
+                    <h3 class="prog-card__title">АМАЗОНКИ</h3>
+                    <p class="prog-card__tagline">Женская энергия, пластика и мощь барабанов.</p>
+                    <p class="prog-card__desc">
+                        Белорусские амазонки покоряют любую сцену. Герл-пауэр и эстетика в четырёх суб-программах: Одержимость, Хиппи, Шафл, Афро.
+                    </p>
+                    <div class="prog-card__tags">
+                        <span><i class="fas fa-venus"></i> Девушки</span>
+                        <span><i class="fas fa-wand-magic-sparkles"></i> Пластика</span>
+                        <span><i class="fas fa-palette"></i> Образы</span>
+                        <span><i class="fas fa-arrows-rotate"></i> 4 стиля</span>
+                    </div>
+                    <a href="amazonki.html" class="btn btn--primary btn--sm prog-card__btn">Подробнее</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Reviews ticker -->
+        <div class="reviews-ticker" data-aos="fade-up" data-aos-delay="200">
+            <div class="reviews-ticker__track">
+                <div class="review-chip">&laquo;Это было невероятно! Весь зал стоял на ушах, гости до сих пор обсуждают&raquo;<span class="review-chip__author">— Организатор корпоратива, Минск</span></div>
+                <div class="review-chip">&laquo;Энергия зашкаливает, мурашки по коже. Лучшее шоу, которое мы видели&raquo;<span class="review-chip__author">— Гость фестиваля VSF</span></div>
+                <div class="review-chip">&laquo;Девочки-амазонки — это нереальное. Красота и мощь одновременно&raquo;<span class="review-chip__author">— Подписчик @baraband_show</span></div>
+                <div class="review-chip">&laquo;Заказывали на свадьбу — гости в абсолютном восторге!&raquo;<span class="review-chip__author">— Молодожёны, Брест</span></div>
+                <div class="review-chip">&laquo;Профессионализм на высоте. Приехали, за 5 минут настроились и дали жару!&raquo;<span class="review-chip__author">— Продюсер мероприятия, Гомель</span></div>
+                <div class="review-chip">&laquo;Единственное шоу барабанов, которое реально танцует, а не просто стоит и бьёт&raquo;<span class="review-chip__author">— Блогер, Instagram</span></div>
+                <!-- Duplicate for seamless loop -->
+                <div class="review-chip">&laquo;Это было невероятно! Весь зал стоял на ушах, гости до сих пор обсуждают&raquo;<span class="review-chip__author">— Организатор корпоратива, Минск</span></div>
+                <div class="review-chip">&laquo;Энергия зашкаливает, мурашки по коже. Лучшее шоу, которое мы видели&raquo;<span class="review-chip__author">— Гость фестиваля VSF</span></div>
+                <div class="review-chip">&laquo;Девочки-амазонки — это нереальное. Красота и мощь одновременно&raquo;<span class="review-chip__author">— Подписчик @baraband_show</span></div>
+                <div class="review-chip">&laquo;Заказывали на свадьбу — гости в абсолютном восторге!&raquo;<span class="review-chip__author">— Молодожёны, Брест</span></div>
+                <div class="review-chip">&laquo;Профессионализм на высоте. Приехали, за 5 минут настроились и дали жару!&raquo;<span class="review-chip__author">— Продюсер мероприятия, Гомель</span></div>
+                <div class="review-chip">&laquo;Единственное шоу барабанов, которое реально танцует, а не просто стоит и бьёт&raquo;<span class="review-chip__author">— Блогер, Instagram</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== USP / COMPARISON ===== -->
+<section class="section section--alt comparison" id="comparison">
+    <div class="container">
+        <div class="text-center" data-aos="fade-up">
+            <div class="section-label mx-auto" style="justify-content:center;">Почему мы</div>
+            <h2 class="section-title">Барабаны + Танец + <span class="text-gradient">Живая энергия</span></h2>
+            <p class="section-subtitle mx-auto">Мы пришли на этот рынок, чтобы дать принципиально новый продукт</p>
+        </div>
+
+        <!-- Dramatic comparison table -->
+        <div class="versus" data-aos="fade-up" data-aos-delay="100">
+            <!-- Header row -->
+            <div class="versus__header">
+                <div class="versus__col-label versus__col-label--us">БАРАБЭНД</div>
+                <div class="versus__col-label versus__col-label--them">Другие шоу</div>
+            </div>
+
+            <!-- Rows -->
+            <div class="versus__row">
+                <div class="versus__cell versus__cell--us">
+                    <div class="versus__icon versus__icon--yes"><i class="fas fa-check"></i></div>
+                    <div>
+                        <strong>Живой звук</strong>
+                        <span>Играем даже на траве — без проводов и аппаратуры</span>
+                    </div>
+                </div>
+                <div class="versus__divider"><i class="fas fa-volume-high"></i></div>
+                <div class="versus__cell versus__cell--them">
+                    <div class="versus__icon versus__icon--no"><i class="fas fa-xmark"></i></div>
+                    <div>
+                        <strong>Фонограмма</strong>
+                        <span>Провода, колонки, зависимость от розетки</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="versus__row">
+                <div class="versus__cell versus__cell--us">
+                    <div class="versus__icon versus__icon--yes"><i class="fas fa-check"></i></div>
+                    <div>
+                        <strong>Оркестр до 50 человек</strong>
+                        <span>3 полноценных состава — работаем одновременно на разных площадках</span>
+                    </div>
+                </div>
+                <div class="versus__divider"><i class="fas fa-users"></i></div>
+                <div class="versus__cell versus__cell--them">
+                    <div class="versus__icon versus__icon--no"><i class="fas fa-xmark"></i></div>
+                    <div>
+                        <strong>3–5 человек</strong>
+                        <span>Один состав, ограниченный масштаб</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="versus__row">
+                <div class="versus__cell versus__cell--us">
+                    <div class="versus__icon versus__icon--yes"><i class="fas fa-check"></i></div>
+                    <div>
+                        <strong>Профессиональная хореография</strong>
+                        <span>Динамичные визуальные формы, синхрон, прыжки</span>
+                    </div>
+                </div>
+                <div class="versus__divider"><i class="fas fa-person-running"></i></div>
+                <div class="versus__cell versus__cell--them">
+                    <div class="versus__icon versus__icon--no"><i class="fas fa-xmark"></i></div>
+                    <div>
+                        <strong>Статика</strong>
+                        <span>Стоят на одном месте и бьют по барабанам</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="versus__row">
+                <div class="versus__cell versus__cell--us">
+                    <div class="versus__icon versus__icon--yes"><i class="fas fa-check"></i></div>
+                    <div>
+                        <strong>Актёрское мастерство</strong>
+                        <span>Контакт с публикой, эмоции, вовлечение зрителей</span>
+                    </div>
+                </div>
+                <div class="versus__divider"><i class="fas fa-masks-theater"></i></div>
+                <div class="versus__cell versus__cell--them">
+                    <div class="versus__icon versus__icon--no"><i class="fas fa-xmark"></i></div>
+                    <div>
+                        <strong>Нет взаимодействия</strong>
+                        <span>Мёртвые лица, ноль контакта с залом</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="versus__row">
+                <div class="versus__cell versus__cell--us">
+                    <div class="versus__icon versus__icon--yes"><i class="fas fa-check"></i></div>
+                    <div>
+                        <strong>90% артистов — девушки</strong>
+                        <span>Яркие артистки с профессиональной подготовкой</span>
+                    </div>
+                </div>
+                <div class="versus__divider"><i class="fas fa-venus-mars"></i></div>
+                <div class="versus__cell versus__cell--them">
+                    <div class="versus__icon versus__icon--no"><i class="fas fa-xmark"></i></div>
+                    <div>
+                        <strong>Стандартный состав</strong>
+                        <span>Одинаковые лица, однообразная подача</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="versus__row">
+                <div class="versus__cell versus__cell--us">
+                    <div class="versus__icon versus__icon--yes"><i class="fas fa-check"></i></div>
+                    <div>
+                        <strong>Полная мобильность</strong>
+                        <span>Барабаны на артистах — появимся в любой точке за секунды</span>
+                    </div>
+                </div>
+                <div class="versus__divider"><i class="fas fa-arrows-up-down-left-right"></i></div>
+                <div class="versus__cell versus__cell--them">
+                    <div class="versus__icon versus__icon--no"><i class="fas fa-xmark"></i></div>
+                    <div>
+                        <strong>Нужна сцена</strong>
+                        <span>Стационарная установка, долгий монтаж</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== SHOW FORMATS ===== -->
+<section class="section" id="formats">
+    <div class="container">
+        <div data-aos="fade-up">
+            <div class="section-label">Форматы шоу</div>
+            <h2 class="section-title">Где мы <span class="text-gradient">выступаем</span></h2>
+            <p class="section-subtitle">Мы уже работали на всех типах площадок — от камерных корпоративов до стадионов на 25 000 зрителей</p>
+        </div>
+
+        <div class="formats__grid">
+            <div class="format-card" data-aos="fade-up" data-aos-delay="0">
+                <div class="format-card__bg">
+                    <div class="img-placeholder"><i class="fas fa-image"></i></div>
+                </div>
+                <div class="format-card__overlay"></div>
+                <div class="format-card__content">
+                    <div class="format-card__icon"><i class="fas fa-building"></i></div>
+                    <h4 class="format-card__title">Корпоративные мероприятия</h4>
+                    <p class="format-card__desc">Новогодние вечеринки, тимбилдинг, юбилеи компаний</p>
+                </div>
+            </div>
+
+            <div class="format-card" data-aos="fade-up" data-aos-delay="50">
+                <div class="format-card__bg">
+                    <div class="img-placeholder"><i class="fas fa-image"></i></div>
+                </div>
+                <div class="format-card__overlay"></div>
+                <div class="format-card__content">
+                    <div class="format-card__icon"><i class="fas fa-futbol"></i></div>
+                    <h4 class="format-card__title">Спортивные мероприятия</h4>
+                    <p class="format-card__desc">Хоккей, марафоны, фигурное катание, стартовые церемонии</p>
+                </div>
+            </div>
+
+            <div class="format-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="format-card__bg">
+                    <div class="img-placeholder"><i class="fas fa-image"></i></div>
+                </div>
+                <div class="format-card__overlay"></div>
+                <div class="format-card__content">
+                    <div class="format-card__icon"><i class="fas fa-city"></i></div>
+                    <h4 class="format-card__title">Городские праздники</h4>
+                    <p class="format-card__desc">Дни города, государственные праздники, выпускные</p>
+                </div>
+            </div>
+
+            <div class="format-card" data-aos="fade-up" data-aos-delay="150">
+                <div class="format-card__bg">
+                    <div class="img-placeholder"><i class="fas fa-image"></i></div>
+                </div>
+                <div class="format-card__overlay"></div>
+                <div class="format-card__content">
+                    <div class="format-card__icon"><i class="fas fa-tent"></i></div>
+                    <h4 class="format-card__title">Фестивали</h4>
+                    <p class="format-card__desc">Славянский базар, VSF, БелБэт, Востау и другие</p>
+                </div>
+            </div>
+
+            <div class="format-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="format-card__bg">
+                    <div class="img-placeholder"><i class="fas fa-image"></i></div>
+                </div>
+                <div class="format-card__overlay"></div>
+                <div class="format-card__content">
+                    <div class="format-card__icon"><i class="fas fa-flag"></i></div>
+                    <h4 class="format-card__title">Парады и шествия</h4>
+                    <p class="format-card__desc">Уличные шествия, карнавалы, открытия мероприятий</p>
+                </div>
+            </div>
+
+            <div class="format-card" data-aos="fade-up" data-aos-delay="250">
+                <div class="format-card__bg">
+                    <div class="img-placeholder"><i class="fas fa-image"></i></div>
+                </div>
+                <div class="format-card__overlay"></div>
+                <div class="format-card__content">
+                    <div class="format-card__icon"><i class="fas fa-tv"></i></div>
+                    <h4 class="format-card__title">Телевидение и коллаборации</h4>
+                    <p class="format-card__desc">ТВ-проекты, совместные выступления с артистами</p>
+                </div>
+            </div>
+
+            <div class="format-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="format-card__bg">
+                    <div class="img-placeholder"><i class="fas fa-image"></i></div>
+                </div>
+                <div class="format-card__overlay"></div>
+                <div class="format-card__content">
+                    <div class="format-card__icon"><i class="fas fa-key"></i></div>
+                    <h4 class="format-card__title">Проекты под ключ</h4>
+                    <p class="format-card__desc">Масштабные постановки с полной организацией</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CTA MARKETING BLOCK ===== -->
+<section class="cta-block">
+    <div class="container">
+        <div class="cta-block__inner" data-aos="zoom-in-up">
+            <div class="cta-block__content">
+                <div>
+                    <h2 class="cta-block__title">Получите 3 креативные концепции шоу под ваш сценарий</h2>
+                    <p class="cta-block__text">
+                        Точная цена с фиксацией на 30 дней. Оставьте заявку, и наш продюсер
+                        свяжется с вами в течение часа.
+                    </p>
+                    <a href="#contact" class="btn" style="background:#fff;color:var(--primary);font-weight:800;">
+                        <i class="fas fa-paper-plane"></i>
+                        Оставить заявку
+                    </a>
+                </div>
+                <div class="cta-block__steps">
+                    <div class="cta-step">
+                        <div class="cta-step__num">1</div>
+                        <div class="cta-step__text">Уточняем дату, город и формат вашего события</div>
+                    </div>
+                    <div class="cta-step">
+                        <div class="cta-step__num">2</div>
+                        <div class="cta-step__text">Обсуждаем задачу, сценарий и ваши пожелания</div>
+                    </div>
+                    <div class="cta-step">
+                        <div class="cta-step__num">3</div>
+                        <div class="cta-step__text">Предлагаем варианты шоу, костюмы и хронометраж</div>
+                    </div>
+                    <div class="cta-step">
+                        <div class="cta-step__num">4</div>
+                        <div class="cta-step__text">Согласовываем цену и заключаем договор</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CUSTOM OFFER ===== -->
+<section class="section section--alt" id="products">
+    <div class="container">
+        <div class="text-center" data-aos="fade-up">
+            <div class="section-label mx-auto" style="justify-content:center;">Гибкость</div>
+            <h2 class="section-title">Шоу под <span class="text-gradient">ваши задачи</span></h2>
+            <p class="section-subtitle mx-auto">Мы не продаём шаблоны — мы собираем уникальное выступление под ваш сценарий, площадку и бюджет</p>
+        </div>
+
+        <!-- Hero feature: Custom offer -->
+        <div class="custom-offer" data-aos="fade-up" data-aos-delay="100">
+            <div class="custom-offer__visual">
+                <div class="img-placeholder" style="font-size:4rem;"><i class="fas fa-wand-magic-sparkles"></i></div>
+            </div>
+            <div class="custom-offer__content">
+                <h3 class="custom-offer__title">Каждое шоу — уникальный проект</h3>
+                <p class="custom-offer__text">
+                    У нас есть готовые программы, но главная сила БАРАБЭНД — адаптация. Мы берём базу и перестраиваем её под конкретное событие: меняем хронометраж, количество артистов, костюмы, хореографию и сценарий. Результат — шоу, которое идеально вписывается именно в ваше мероприятие.
+                </p>
+                <a href="#contact" class="btn btn--primary">
+                    <i class="fas fa-paper-plane"></i> Обсудить задачу
+                </a>
+            </div>
+        </div>
+
+        <!-- 3 capability cards -->
+        <div class="capabilities" data-aos="fade-up" data-aos-delay="200">
+
+            <div class="capability-card">
+                <div class="capability-card__icon"><i class="fas fa-sliders"></i></div>
+                <h4 class="capability-card__title">Гибкая адаптация</h4>
+                <p class="capability-card__desc">Меняем формат, длительность, количество артистов и костюмы под любую площадку — от камерного зала до стадиона. Барабаны закреплены на артистах, что делает возможным выступление без сцены и монтажа.</p>
+                <ul class="capability-card__list">
+                    <li><i class="fas fa-check"></i> от 3 до 60 минут</li>
+                    <li><i class="fas fa-check"></i> от 5 до 50 артистов</li>
+                    <li><i class="fas fa-check"></i> любая площадка</li>
+                </ul>
+            </div>
+
+            <div class="capability-card">
+                <div class="capability-card__icon"><i class="fas fa-star"></i></div>
+                <h4 class="capability-card__title">Интерактив и VIP</h4>
+                <p class="capability-card__desc">Дополните шоу интерактивом: мастер-класс по барабанам для ваших гостей, фотозона с артистами, сквозное появление среди зрителей. VIP-формат — персональное шоу с максимальным вовлечением.</p>
+                <ul class="capability-card__list">
+                    <li><i class="fas fa-check"></i> мастер-классы</li>
+                    <li><i class="fas fa-check"></i> фотозоны</li>
+                    <li><i class="fas fa-check"></i> VIP-программы</li>
+                </ul>
+            </div>
+
+            <div class="capability-card">
+                <div class="capability-card__icon"><i class="fas fa-key"></i></div>
+                <h4 class="capability-card__title">Проект под ключ</h4>
+                <p class="capability-card__desc">Полная продакшн-постановка: напишем сценарий, поставим хореографию, подберём костюмы и музыку. Вы получаете готовое шоу с авторской концепцией — достаточно просто назвать дату.</p>
+                <ul class="capability-card__list">
+                    <li><i class="fas fa-check"></i> авторский сценарий</li>
+                    <li><i class="fas fa-check"></i> уникальные костюмы</li>
+                    <li><i class="fas fa-check"></i> полное сопровождение</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ===== STATISTICS ===== -->
+<section class="section stats" id="stats">
+    <div class="container">
+        <div class="text-center" data-aos="fade-up">
+            <div class="section-label mx-auto" style="justify-content:center;">БАРАБЭНД в цифрах</div>
+            <h2 class="section-title">Факты, которые <span class="text-gradient">говорят за нас</span></h2>
+        </div>
+
+        <div class="stats__grid">
+            <div class="stat-card" data-aos="fade-up" data-aos-delay="0">
+                <div class="stat-card__number" data-count="7">0</div>
+                <div class="stat-card__label">лет на сцене</div>
+            </div>
+            <div class="stat-card" data-aos="fade-up" data-aos-delay="50">
+                <div class="stat-card__number" data-count="50">0</div>
+                <div class="stat-card__label">артистов в команде</div>
+            </div>
+            <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="stat-card__number" data-count="600" data-suffix="+">0</div>
+                <div class="stat-card__label">выступлений</div>
+            </div>
+            <div class="stat-card" data-aos="fade-up" data-aos-delay="150">
+                <div class="stat-card__number" data-count="3">0</div>
+                <div class="stat-card__label">состава одновременно</div>
+            </div>
+            <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="stat-card__number" data-count="25000">0</div>
+                <div class="stat-card__label">зрителей одновременно</div>
+            </div>
+            <div class="stat-card" data-aos="fade-up" data-aos-delay="250">
+                <div class="stat-card__number" data-count="90" data-suffix="%">0</div>
+                <div class="stat-card__label">артистов — девушки</div>
+            </div>
+            <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="stat-card__number" data-count="15" data-suffix="%">0</div>
+                <div class="stat-card__label">учеников попадают в основной состав</div>
+            </div>
+            <div class="stat-card" data-aos="fade-up" data-aos-delay="350">
+                <div class="stat-card__number" data-count="60">0</div>
+                <div class="stat-card__label">минут максимальное шоу</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== WORK PROCESS ===== -->
+<section class="section section--alt" id="process">
+    <div class="container">
+        <div class="text-center" data-aos="fade-up">
+            <div class="section-label mx-auto" style="justify-content:center;">Как мы работаем</div>
+            <h2 class="section-title">Отлаженный процесс от <span class="text-gradient">заявки до шоу</span></h2>
+            <p class="section-subtitle mx-auto">Компетентный продюсер и штат гастрольных менеджеров сопровождают вас на каждом этапе</p>
+        </div>
+
+        <div class="process__timeline">
+            <div class="process-step" data-aos="fade-up" data-aos-delay="0">
+                <div class="process-step__num">1</div>
+                <h4 class="process-step__title">Заявка</h4>
+                <p class="process-step__desc">Вы оставляете заявку — мы связываемся в течение часа</p>
+            </div>
+            <div class="process-step" data-aos="fade-up" data-aos-delay="100">
+                <div class="process-step__num">2</div>
+                <h4 class="process-step__title">Обсуждение</h4>
+                <p class="process-step__desc">Уточняем дату, город, формат и ваши пожелания</p>
+            </div>
+            <div class="process-step" data-aos="fade-up" data-aos-delay="200">
+                <div class="process-step__num">3</div>
+                <h4 class="process-step__title">Концепция</h4>
+                <p class="process-step__desc">Предлагаем 3 варианта шоу под ваш сценарий</p>
+            </div>
+            <div class="process-step" data-aos="fade-up" data-aos-delay="300">
+                <div class="process-step__num">4</div>
+                <h4 class="process-step__title">Договор</h4>
+                <p class="process-step__desc">Согласовываем цену и фиксируем условия</p>
+            </div>
+            <div class="process-step" data-aos="fade-up" data-aos-delay="400">
+                <div class="process-step__num">5</div>
+                <h4 class="process-step__title">Шоу!</h4>
+                <p class="process-step__desc">Приезжаем, готовимся за минуты и даём жару!</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== GEOGRAPHY / MAP ===== -->
+<section class="section" id="geography">
+    <div class="container">
+        <div class="text-center" data-aos="fade-up">
+            <div class="section-label mx-auto" style="justify-content:center;">География</div>
+            <h2 class="section-title">Сейчас и <span class="text-gradient">здесь</span></h2>
+            <p class="section-subtitle mx-auto">3 состава позволяют выступать одновременно на разных площадках. Работаем по всей Беларуси и России — Минск, Брест, Гомель, Могилёв, Витебск, Москва, Санкт-Петербург и далее.</p>
+        </div>
+
+        <!-- Partner agencies -->
+        <div class="partners__grid" data-aos="fade-up" data-aos-delay="100">
+            <!-- Replace with actual partner logos -->
+            <div style="height:48px;width:120px;background:var(--bg-elevated);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--text-muted);font-size:0.75rem;">Партнёр 1</div>
+            <div style="height:48px;width:120px;background:var(--bg-elevated);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--text-muted);font-size:0.75rem;">Партнёр 2</div>
+            <div style="height:48px;width:120px;background:var(--bg-elevated);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--text-muted);font-size:0.75rem;">Партнёр 3</div>
+            <div style="height:48px;width:120px;background:var(--bg-elevated);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--text-muted);font-size:0.75rem;">Партнёр 4</div>
+            <div style="height:48px;width:120px;background:var(--bg-elevated);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--text-muted);font-size:0.75rem;">Партнёр 5</div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section class="section section--alt" id="gallery">
+    <div class="container">
+        <div class="text-center" data-aos="fade-up">
+            <div class="section-label mx-auto" style="justify-content:center;">Галерея</div>
+            <h2 class="section-title">Много ярких <span class="text-gradient">моментов</span></h2>
+        </div>
+
+        <div class="gallery__grid" data-aos="fade-up" data-aos-delay="100">
+            <a href="img/gallery/1.jpg" class="gallery__item glightbox" data-gallery="gallery1">
+                <div class="img-placeholder"><i class="fas fa-image"></i></div>
+                <div class="gallery__item__overlay"><i class="fas fa-expand"></i></div>
+            </a>
+            <a href="img/gallery/2.jpg" class="gallery__item glightbox" data-gallery="gallery1">
+                <div class="img-placeholder"><i class="fas fa-image"></i></div>
+                <div class="gallery__item__overlay"><i class="fas fa-expand"></i></div>
+            </a>
+            <a href="img/gallery/3.jpg" class="gallery__item glightbox" data-gallery="gallery1">
+                <div class="img-placeholder"><i class="fas fa-image"></i></div>
+                <div class="gallery__item__overlay"><i class="fas fa-expand"></i></div>
+            </a>
+            <a href="img/gallery/4.jpg" class="gallery__item glightbox" data-gallery="gallery1">
+                <div class="img-placeholder"><i class="fas fa-image"></i></div>
+                <div class="gallery__item__overlay"><i class="fas fa-expand"></i></div>
+            </a>
+            <a href="img/gallery/5.jpg" class="gallery__item glightbox" data-gallery="gallery1">
+                <div class="img-placeholder"><i class="fas fa-image"></i></div>
+                <div class="gallery__item__overlay"><i class="fas fa-expand"></i></div>
+            </a>
+            <a href="img/gallery/6.jpg" class="gallery__item glightbox" data-gallery="gallery1">
+                <div class="img-placeholder"><i class="fas fa-image"></i></div>
+                <div class="gallery__item__overlay"><i class="fas fa-expand"></i></div>
+            </a>
+            <a href="img/gallery/7.jpg" class="gallery__item glightbox" data-gallery="gallery1">
+                <div class="img-placeholder"><i class="fas fa-image"></i></div>
+                <div class="gallery__item__overlay"><i class="fas fa-expand"></i></div>
+            </a>
+            <a href="img/gallery/8.jpg" class="gallery__item glightbox" data-gallery="gallery1">
+                <div class="img-placeholder"><i class="fas fa-image"></i></div>
+                <div class="gallery__item__overlay"><i class="fas fa-expand"></i></div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CONTACT FORM ===== -->
+<section class="section contact" id="contact">
+    <div class="container">
+        <div data-aos="fade-up">
+            <div class="section-label">Связаться с нами</div>
+            <h2 class="section-title">Оставьте заявку — <span class="text-gradient">мы перезвоним</span></h2>
+            <p class="section-subtitle">Наш продюсер ответит на ваши вопросы и поможет подобрать идеальный формат шоу для вашего мероприятия</p>
+        </div>
+
+        <div class="contact__grid">
+            <div data-aos="fade-up" data-aos-delay="100">
+                <form class="contact-form" id="contactForm" action="send.html" method="POST">
+                    <div class="form-message form-message--success" id="formSuccess">
+                        Заявка отправлена! Продюсер свяжется с вами в ближайшее время.
+                    </div>
+                    <div class="form-message form-message--error" id="formError">
+                        Произошла ошибка. Попробуйте ещё раз или напишите нам в Telegram.
+                    </div>
+
+                    <div class="form-group">
+                        <label for="name">Ваше имя</label>
+                        <input type="text" class="form-input" id="name" name="name" placeholder="Как вас зовут?" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Телефон</label>
+                        <input type="tel" class="form-input" id="phone" name="phone" placeholder="+375 (__) ___-__-__" required>
+                    </div>
+
+                    <div class="form-submit">
+                        <button type="submit" class="btn btn--primary" style="width:100%;">
+                            <i class="fas fa-paper-plane"></i>
+                            Перезвоните мне
+                        </button>
+                    </div>
+                    <p class="form-note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных</p>
+                </form>
+            </div>
+
+            <div class="contact-info" data-aos="fade-up" data-aos-delay="200">
+                <div class="contact-info__item">
+                    <div class="contact-info__icon"><i class="fas fa-user-tie"></i></div>
+                    <div class="contact-info__text">
+                        <h4>Продюсер — Александр</h4>
+                        <a href="tel:+375292203070">+375 (29) 220-30-70</a>
+                    </div>
+                </div>
+
+                <div class="contact-info__item">
+                    <div class="contact-info__icon"><i class="fas fa-user"></i></div>
+                    <div class="contact-info__text">
+                        <h4>Руководитель — Вадим</h4>
+                        <a href="tel:+375333589445">+375 (33) 358-94-45</a>
+                    </div>
+                </div>
+
+                <div class="contact-info__item">
+                    <div class="contact-info__icon"><i class="fas fa-envelope"></i></div>
+                    <div class="contact-info__text">
+                        <h4>Email</h4>
+                        <a href="mailto:info@baraband.by">info@baraband.by</a>
+                    </div>
+                </div>
+
+                <div class="contact-info__item">
+                    <div class="contact-info__icon"><i class="fas fa-location-dot"></i></div>
+                    <div class="contact-info__text">
+                        <h4>Адрес</h4>
+                        <p>Беларусь, Брест</p>
+                        <p style="font-size:0.8rem;color:var(--text-muted);margin-top:4px;">Работаем по всей Беларуси и России</p>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 style="margin-bottom: 12px;">Мы в социальных сетях</h4>
+                    <div class="contact-info__socials">
+                        <a href="https://instagram.com/baraband_show" target="_blank" rel="noopener" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://t.me/baraband_show" target="_blank" rel="noopener" aria-label="Telegram">
+                            <i class="fab fa-telegram-plane"></i>
+                        </a>
+                        <a href="https://wa.me/375292203070" target="_blank" rel="noopener" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="https://vk.com/baraband_show" target="_blank" rel="noopener" aria-label="VK">
+                            <i class="fab fa-vk"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div style="padding:24px;background:var(--bg-card);border:1px solid var(--border-color);border-radius:var(--radius-lg);">
+                    <h4 style="margin-bottom:8px;"><i class="fas fa-clock" style="color:var(--primary);margin-right:8px;"></i>Быстрый ответ</h4>
+                    <p style="font-size:0.9rem;color:var(--text-secondary);line-height:1.6;">
+                        Напишите продюсеру напрямую в Telegram — ответим в течение 15 минут в рабочее время.
+                    </p>
+                    <a href="https://t.me/baraband_producer" target="_blank" rel="noopener" class="btn btn--ghost btn--sm" style="margin-top:16px;">
+                        <i class="fab fa-telegram-plane"></i> Написать в Telegram
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer__inner">
+            <div class="footer__copy">
+                &copy; 2026 БАРАБЭНД — Шоу барабанов нового формата. ИП Симанюк С.Н., УНП 291833803
+            </div>
+            <div class="footer__links">
+                <a href="index.html">На главную</a>
+                <a href="index.html#programs">Программы</a>
+                <a href="#contact">Контакты</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- ===== FLOATING CONTACT WIDGET ===== -->
+<div class="float-widget" id="floatWidget">
+    <div class="float-widget__items">
+        <a href="https://t.me/baraband_producer" target="_blank" rel="noopener" class="float-widget__item">
+            <i class="fab fa-telegram-plane"></i> Telegram
+        </a>
+        <a href="https://wa.me/375292203070" target="_blank" rel="noopener" class="float-widget__item">
+            <i class="fab fa-whatsapp"></i> WhatsApp
+        </a>
+        <a href="tel:+375292203070" class="float-widget__item">
+            <i class="fas fa-phone"></i> Позвонить
+        </a>
+    </div>
+    <button class="float-widget__toggle" id="floatToggle" aria-label="Связаться">
+        <i class="fas fa-comment-dots"></i>
+    </button>
+</div>
+
+<!-- ===== VIDEO MODAL ===== -->
+<div class="video-modal" id="videoModal">
+    <button class="video-modal__close" id="videoModalClose"><i class="fas fa-xmark"></i></button>
+    <div class="video-modal__body">
+        <iframe id="videoIframe" src="" allow="autoplay; fullscreen" allowfullscreen></iframe>
+    </div>
+</div>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
